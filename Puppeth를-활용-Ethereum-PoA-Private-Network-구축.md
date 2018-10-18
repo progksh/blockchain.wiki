@@ -75,49 +75,49 @@ sealer1, sealer2, sealer3은 PoA의 검증 노드가 되고 이 3개의 노드�
 `> 5`
 
 // 생성해둔 signer계정의 주소를 입력  
-`Which accounts are allowed to seal? (mandatory at least one)`
+`Which accounts are allowed to seal? (mandatory at least one)`  
 `> 0xc3a4a53e80619bdeafc6f6f57f2eed164977faaa`  
 `> 0xa5c8b64cd80ea2045154c4a5aa6ec0c994082dd0`  
 `> 0xe431c6ba3a3f48db223f1144bcd07eaa930bbb55`  
-> 0x  
+`> 0x`  
 
-// 미리 이더를 지급받아놓을 계정의 주소를 입력
-`Which accounts should be pre-funded? (advisable at least one)`
+// 미리 이더를 지급받아놓을 계정의 주소를 입력  
+`Which accounts should be pre-funded? (advisable at least one)`  
 `> 0xa5c8b64cd80ea2045154c4a5aa6ec0c994082dd0`  
 `> 0xc3a4a53e80619bdeafc6f6f57f2eed164977faaa`  
 `> 0xe431c6ba3a3f48db223f1144bcd07eaa930bbb55`  
 `> 0x`  
 
-// 사용할 networkid를 입력 디폴트는 랜덤
-`Specify your chain/network ID if you want an explicit one (default = random)`
-`> 1515`
-`INFO [10-18|11:07:10.278] Configured new genesis block`
+// 사용할 networkid를 입력 디폴트는 랜덤  
+`Specify your chain/network ID if you want an explicit one (default = random)`  
+`> 1515`  
+`INFO [10-18|11:07:10.278] Configured new genesis block`  
 
-// 2. 위에서 설정한 genesis파일 추출
-`What would you like to do? (default = stats)`
-` 1. Show network stats`
-` 2. Manage existing genesis`
-` 3. Track new remote server`
-` 4. Deploy network components`
-`> 2`
+// 2. 위에서 설정한 genesis파일 추출  
+`What would you like to do? (default = stats)`  
+` 1. Show network stats`  
+` 2. Manage existing genesis`  
+` 3. Track new remote server`  
+` 4. Deploy network components`  
+`> 2`  
 
-` 1. Modify existing fork rules`
-` 2. Export genesis configuration`
-` 3. Remove genesis configuration`
-`> 2`
+` 1. Modify existing fork rules`  
+` 2. Export genesis configuration`  
+` 3. Remove genesis configuration`  
+`> 2`  
 
 // 저장될 genesis파일명 입력 디폴트는 정의한 네트워크이름의 json파일  
-`Which file to save the genesis into? (default = soblonet.json)`
-`> genesis.json`
-`INFO [10-18|11:07:56.156] Exported existing genesis block `
+`Which file to save the genesis into? (default = soblonet.json)`  
+`> genesis.json`  
+`INFO [10-18|11:07:56.156] Exported existing genesis block `  
 
 // contrl+c로 설정 종료  
-`What would you like to do? (default = stats)`
-` 1. Show network stats`
-` 2. Manage existing genesis`
-` 3. Track new remote server`
-` 4. Deploy network components`
-`> ^C`
+`What would you like to do? (default = stats)`  
+` 1. Show network stats`  
+` 2. Manage existing genesis`  
+` 3. Track new remote server`  
+` 4. Deploy network components`  
+`> ^C`  
 
 위 과정이 끝나면 설정된 genesis.json 파일이 생성된다.  
 
