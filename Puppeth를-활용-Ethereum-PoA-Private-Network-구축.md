@@ -48,31 +48,31 @@ sealer1, sealer2, sealer3은 PoA의 검증 노드가 되고 이 3개의 노드�
 `$ puppeth`  
 
 // 생성할 네트워크의 이름을 정의  
-`Please specify a network name to administer (no spaces or hyphens, please)`
-`> soblonetwork`
+`Please specify a network name to administer (no spaces or hyphens, please)`  
+`> soblonetwork`  
 
-`Sweet, you can set this via --network=soblonet next time!`
+`Sweet, you can set this via --network=soblonet next time!`  
 
-`INFO [10-18|11:05:27.881] Administering Ethereum network           name=soblonet`
-`WARN [10-18|11:05:27.881] No previous configurations found         path=/Users/jin/.puppeth/soblonet`
+`INFO [10-18|11:05:27.881] Administering Ethereum network           name=soblonet`  
+`WARN [10-18|11:05:27.881] No previous configurations found         path=/Users/jin/.puppeth/soblonet`  
 
 // 2. 새로운 genesis파일 정의  
-`What would you like to do? (default = stats)`
-` 1. Show network stats`
-` 2. Configure new genesis`
-` 3. Track new remote server`
-` 4. Deploy network components`
-` > 2`
+`What would you like to do? (default = stats)`  
+` 1. Show network stats`  
+` 2. Configure new genesis`  
+` 3. Track new remote server`  
+` 4. Deploy network components`  
+` > 2`  
 
 // 2. Clique - PoA엔진 선택  
-`Which consensus engine to use? (default = clique)`
-` 1. Ethash - proof-of-work`
-` 2. Clique - proof-of-authority`
-` > 2`
+`Which consensus engine to use? (default = clique)`  
+` 1. Ethash - proof-of-work`  
+` 2. Clique - proof-of-authority`  
+` > 2`  
 
 // 블록의 생성시간 정의  
-`How many seconds should blocks take? (default = 15)`
-`> 5`
+`How many seconds should blocks take? (default = 15)`  
+`> 5`  
 
 // 생성해둔 signer계정의 주소를 입력  
 `Which accounts are allowed to seal? (mandatory at least one)`  
