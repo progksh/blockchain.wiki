@@ -1,4 +1,4 @@
-# 이더리움에서 제공하는 합의 알고리즘은 Ethash(PoW), Clique(PoA), Casper(PoS *update 예정)  
+## 이더리움에서 제공하는 합의 알고리즘은 Ethash(PoW), Clique(PoA), Casper(PoS *update 예정)  
 
 Puppeth는 Ethereum private network manager로  
 Ethash와 Clique로 구성할 수 있으며 CLI를 통해 쉽고 빠르게 private network를 구성할 수 있게한다.  
