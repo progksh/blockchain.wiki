@@ -161,7 +161,7 @@ Puppeth에서 만든 genesis.json파일로 생성해둔 sealer 노드들을 초�
 # eth-netstats 실행  
 
 노드를 실행할 때 --ethstats 옵션으로 설정해주었던 soblo로 값을 주면 된다.  
-` WS_SECRET=soblo npm start ` 
+`$ WS_SECRET=soblo npm start ` 
 
 ` eth-netstats@0.0.9 start /Users/jin/dev/eth-netstats`  
 ` node ./bin/www `
