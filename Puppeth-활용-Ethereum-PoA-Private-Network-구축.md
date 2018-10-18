@@ -132,7 +132,7 @@ bootnode는 노드들 끼리의 연결을 돕는 역활을 한다.
 `edef308838d69ba102ad3309570a4600b306d5d2992a07cab708f7e7e94eb3d7`  
 
 
-생성된 boot.key파일로 bootnode를 실행한다.
+생성된 boot.key파일로 bootnode를 실행한다.  
 `$ bootnode -nodekey boot.key -verbosity 9`    
 `INFO [10-18|12:04:17.520] UDP listener up                          self=enode://589792305dc56b5e363b07fa2d008b83ef4cc3019559bdf05a96c1ac10bf759d08fb625783d0589c48191279b894b5e89fca8e6b62ed29778e4c33c56ba4442a@[::]:30301`  
 
